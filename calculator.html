@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loop Economics Calculator — Circular Economy Marketplace Guide</title>
+    <meta name="description" content="Interactive circular economy marketplace calculator estimating waste diverted, emissions avoided, and retained value. CMR School, Kundapally and Powered by Oroindia.com." />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="calculator">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-wordmark" href="./index.html">Circular Guide</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html">Overview</a>
+          <a class="nav-link" href="./models.html">Models</a>
+          <a class="nav-link" href="./calculator.html" aria-current="page">Calculator</a>
+          <a class="nav-link" href="./about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-secondary" href="./models.html">Explore Models</a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer" data-menu-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+      <a href="./index.html">Overview</a>
+      <a href="./models.html">Models</a>
+      <a href="./calculator.html" aria-current="page">Calculator</a>
+      <a href="./about.html">About</a>
+      <a class="btn btn-secondary" href="./models.html">Explore Models</a>
+    </div>
+
+    <main id="main-content">
+      <section class="page-intro section-surface">
+        <div class="container page-intro-grid">
+          <div>
+            <p class="kicker">Chapter 02 · Interactive Model</p>
+            <h1>Loop economics calculator</h1>
+            <p class="lead">
+              Adjust return rates, cycle depth, and handling costs to compare a circular marketplace against single-use linear sales.
+            </p>
+          </div>
+          <div class="page-intro-aside">
+            All formulas run directly in your browser with transparent emission and mass factors documented on the <a href="./about.html#methodology">About page</a>.
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="preset-row">
+            <span class="preset-label">Load Scenario:</span>
+            <div class="segmented" role="group" aria-label="Marketplace scenario presets">
+              <button type="button" data-preset="refurb" aria-pressed="true" class="is-active">Refurbish Hub</button>
+              <button type="button" data-preset="refill" aria-pressed="false">Refill Pantry</button>
+              <button type="button" data-preset="library" aria-pressed="false">Tool Library</button>
+              <button type="button" data-preset="packaging" aria-pressed="false">Crate Pool</button>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Display currency" style="margin-left: auto;">
+              <button type="button" data-currency="INR" aria-pressed="true" class="is-active">INR ₹</button>
+              <button type="button" data-currency="USD" aria-pressed="false">USD $</button>
+            </div>
+          </div>
+
+          <div class="calc-layout">
+            <!-- Inputs Panel -->
+            <form class="calc-panel" id="calc-form" novalidate>
+              <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Operating Assumptions</h2>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-sector">Product Category</label>
+                  <span class="calc-readout tabular" id="readout-factor">3.8 kg CO₂e/kg</span>
+                </div>
+                <select class="calc-select" id="calc-sector">
+                  <option value="electronics">Small Electronics &amp; Lighting (12.0 kg CO₂e/kg)</option>
+                  <option value="apparel">Apparel &amp; Textiles (8.5 kg CO₂e/kg)</option>
+                  <option value="furniture">Furniture &amp; Timber Goods (2.9 kg CO₂e/kg)</option>
+                  <option value="packaging">Rigid Crates &amp; Transit Packaging (2.4 kg CO₂e/kg)</option>
+                  <option value="glass">Glass &amp; Pantry Vessels (1.2 kg CO₂e/kg)</option>
+                </select>
+                <p class="calc-hint">Embodied carbon factor per kilogram of displaced virgin product.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-volume">Monthly Units Dispatched</label>
+                  <output class="calc-readout tabular" for="calc-volume" id="readout-volume">450 units</output>
+                </div>
+                <input type="range" id="calc-volume" min="50" max="5000" step="50" value="450" />
+                <p class="calc-hint">Total customer checkouts, deliveries, or bookings per month.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-mass">Average Mass per Unit</label>
+                  <output class="calc-readout tabular" for="calc-mass" id="readout-mass">1.8 kg</output>
+                </div>
+                <input type="range" id="calc-mass" min="0.2" max="25" step="0.2" value="1.8" />
+                <p class="calc-hint">Weight of one intact product or reusable container.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-value">Virgin Replacement Value</label>
+                  <output class="calc-readout tabular" for="calc-value" id="readout-value">₹2,400</output>
+                </div>
+                <input type="range" id="calc-value" min="100" max="15000" step="100" value="2400" />
+                <p class="calc-hint">Typical retail price to produce and buy a brand-new unit.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-return">Customer Return Rate</label>
+                  <output class="calc-readout tabular" for="calc-return" id="readout-return">68%</output>
+                </div>
+                <input type="range" id="calc-return" min="10" max="95" step="1" value="68" />
+                <p class="calc-hint">Share of dispatched units successfully recovered at end of cycle.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-cycles">Expected Cycles per Returned Unit</label>
+                  <output class="calc-readout tabular" for="calc-cycles" id="readout-cycles">3.5×</output>
+                </div>
+                <input type="range" id="calc-cycles" min="1.5" max="20" step="0.5" value="3.5" />
+                <p class="calc-hint">How many times a recovered item circulates before retiring.</p>
+              </div>
+
+              <div class="calc-field">
+                <div class="calc-field-top">
+                  <label for="calc-turn-cost">Turnaround Cost (% of New Value)</label>
+                  <output class="calc-readout tabular" for="calc-turn-cost" id="readout-turn-cost">18%</output>
+                </div>
+                <input type="range" id="calc-turn-cost" min="2" max="45" step="1" value="18" />
+                <p class="calc-hint">Combined reverse shipping, inspection, washing, and repair cost per cycle.</p>
+              </div>
+            </form>
+
+            <!-- Live Results Folio -->
+            <div class="calc-panel calc-results-sticky" aria-live="polite">
+              <div class="loop-gauge-wrap">
+                <svg class="gauge-svg" viewBox="0 0 184 184" role="img" aria-label="Circularity ratio and value retention ring diagram">
+                  <circle class="gauge-track" cx="92" cy="92" r="74"></circle>
+                  <circle class="gauge-arc" id="gauge-circularity-arc" cx="92" cy="92" r="74" stroke-dasharray="464.96" stroke-dashoffset="220"></circle>
+                  <circle cx="92" cy="92" r="56" fill="none" stroke="#e4ebe2" stroke-width="7"></circle>
+                  <circle class="gauge-inner-arc" id="gauge-value-arc" cx="92" cy="92" r="56" stroke-dasharray="351.86" stroke-dashoffset="160"></circle>
+                  <text class="gauge-value tabular" x="92" y="94" text-anchor="middle" id="gauge-percent-text">48%</text>
+                  <text class="gauge-sub" x="92" y="114" text-anchor="middle">Circularity</text>
+                </svg>
+
+                <div>
+                  <p class="meta-line" style="margin-bottom: 0.4rem;">
+                    <span>Outer arc: Circularity ratio</span>
+                    <span class="meta-sep" aria-hidden="true">·</span>
+                    <span>Inner arc: Value retained</span>
+                  </p>
+                  <h2 style="font-size: 1.35rem; margin-bottom: 0.5rem;" id="scenario-summary-title">Strong Middle-Loop Potential</h2>
+                  <p style="font-size: 0.9375rem; color: var(--ink-soft);" id="scenario-summary-copy">
+                    At 68% return and 3.5 cycles per unit, each recovered item avoids over two virgin replacements net of turnaround effort.
+                  </p>
+                </div>
+              </div>
+
+              <div class="kpi-grid">
+                <div class="kpi-cell">
+                  <span>Landfill Waste Diverted / yr</span>
+                  <strong class="tabular accent-pine" id="kpi-waste">0 kg</strong>
+                </div>
+                <div class="kpi-cell">
+                  <span>Estimated CO₂e Avoided / yr</span>
+                  <strong class="tabular accent-pine" id="kpi-co2">0.0 t</strong>
+                </div>
+                <div class="kpi-cell">
+                  <span>Net Value Retained / yr</span>
+                  <strong class="tabular accent-brass" id="kpi-value">₹0</strong>
+                </div>
+                <div class="kpi-cell">
+                  <span>Effective Cost per Use</span>
+                  <strong class="tabular" id="kpi-unit-cost">₹0</strong>
+                </div>
+              </div>
+
+              <div class="comparison-section">
+                <div class="comparison-head">
+                  <h3 style="font-size: 1rem;">Linear vs. Circular per 1,000 Uses</h3>
+                  <div class="segmented" role="group" aria-label="Comparison metric">
+                    <button type="button" data-compare="mass" aria-pressed="true" class="is-active">Mass</button>
+                    <button type="button" data-compare="cost" aria-pressed="false">Cost</button>
+                  </div>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-meta">
+                    <span>Linear (single-use baseline)</span>
+                    <strong class="tabular" id="compare-linear-label">0</strong>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill is-linear" id="compare-linear-bar" style="transform: scaleX(1);"></div>
+                  </div>
+                </div>
+
+                <div class="bar-row" style="margin-bottom: 0;">
+                  <div class="bar-meta">
+                    <span>Circular (modeled marketplace)</span>
+                    <strong class="tabular" id="compare-circular-label">0</strong>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill is-circular" id="compare-circular-bar" style="transform: scaleX(0.5);"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-actions">
+                <button class="btn btn-primary" type="button" id="export-csv-btn">Export Summary (CSV)</button>
+                <button class="btn btn-secondary" type="button" id="print-brief-btn">Print Brief</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="method-note">
+            <strong>Model Note:</strong> Displaced units fraction is calculated as <code>returnRate × (1 − 1 / cycles)</code>, representing the share of annual dispatches satisfied without virgin production. Net retained value subtracts turnaround cost per returned cycle. Reverse-logistics emissions are deducted at 6% of displaced virgin emissions per cycle. These projections are directional planning estimates for comparing models—validate with local carrier and repair quotes before finalizing pricing.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="credit-band">
+        <div class="container">
+          <div class="credit-pair" aria-label="Equal project credits">
+            <div class="credit-slot credit-left">CMR School, Kundapally</div>
+            <div class="credit-divider" aria-hidden="true"></div>
+            <div class="credit-slot credit-right">
+              <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Circular Economy Marketplace Guide · Open static reference</span>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./models.html">Models</a>
+          <a href="./calculator.html">Calculator</a>
+          <a href="./about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>

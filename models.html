@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketplace Models — Circular Economy Marketplace Guide</title>
+    <meta name="description" content="Explore eight circular economy marketplace models mapped across inner, middle, and outer recovery loops. CMR School, Kundapally and Powered by Oroindia.com." />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="models">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-wordmark" href="./index.html">Circular Guide</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html">Overview</a>
+          <a class="nav-link" href="./models.html" aria-current="page">Models</a>
+          <a class="nav-link" href="./calculator.html">Calculator</a>
+          <a class="nav-link" href="./about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="./calculator.html">Open Calculator</a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer" data-menu-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+      <a href="./index.html">Overview</a>
+      <a href="./models.html" aria-current="page">Models</a>
+      <a href="./calculator.html">Calculator</a>
+      <a href="./about.html">About</a>
+      <a class="btn btn-primary" href="./calculator.html">Open Calculator</a>
+    </div>
+
+    <main id="main-content">
+      <section class="page-intro section-surface">
+        <div class="container page-intro-grid">
+          <div>
+            <p class="kicker">Chapter 01 · Operating Catalogue</p>
+            <h1>Circular marketplace models</h1>
+            <p class="lead">
+              Eight repeatable formats arranged from tight reuse loops that preserve intact products to outer recovery exchanges that redirect raw feedstock.
+            </p>
+          </div>
+          <div class="page-intro-aside">
+            Select any ring in the concentric loop diagram below to inspect how distance from remanufacturing affects unit cost, turnaround time, and buyer margin.
+          </div>
+        </div>
+      </section>
+
+      <!-- Concentric Loop Map -->
+      <section class="section section-alt" aria-labelledby="concentric-heading">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker">Concentric Recovery Map</p>
+              <h2 id="concentric-heading">Tighter loops capture higher value per cycle</h2>
+              <p>Click a ring or row to highlight that recovery tier and filter the marketplace models below.</p>
+            </div>
+            <button class="btn btn-secondary" type="button" id="ring-reset-btn">Show All Tiers</button>
+          </div>
+
+          <div class="concentric-grid">
+            <div>
+              <svg class="concentric-svg" viewBox="0 0 420 420" role="img" aria-label="Interactive concentric loop map showing Inner Reuse Loop, Middle Refurbish Loop, and Outer Material Recovery Loop">
+                <!-- Outer Ring -->
+                <g class="ring-group" data-ring="outer" role="button" tabindex="0" aria-label="Outer Loop: Material Recovery">
+                  <circle class="ring-track" cx="210" cy="210" r="176" stroke="#4f6d61" stroke-width="14"></circle>
+                  <circle class="loop-flow-stream" cx="210" cy="210" r="176" stroke="#9ab0a5" stroke-width="2" fill="none"></circle>
+                  <text x="210" y="54" text-anchor="middle" fill="#14201a" font-size="12" font-weight="600">Outer · Material Recovery</text>
+                </g>
+
+                <!-- Middle Ring -->
+                <g class="ring-group" data-ring="middle" role="button" tabindex="0" aria-label="Middle Loop: Repair and Refurbish">
+                  <circle class="ring-track" cx="210" cy="210" r="126" stroke="#194d3d" stroke-width="14"></circle>
+                  <circle class="loop-flow-stream" cx="210" cy="210" r="126" stroke="#7aa393" stroke-width="2" fill="none" style="animation-duration: 2.4s;"></circle>
+                  <text x="210" y="106" text-anchor="middle" fill="#194d3d" font-size="12" font-weight="600">Middle · Repair &amp; Resale</text>
+                </g>
+
+                <!-- Inner Ring -->
+                <g class="ring-group is-active" data-ring="inner" role="button" tabindex="0" aria-label="Inner Loop: Direct Reuse and Refill">
+                  <circle class="ring-track" cx="210" cy="210" r="76" stroke="#8a5c16" stroke-width="14"></circle>
+                  <circle class="loop-flow-stream" cx="210" cy="210" r="76" stroke="#d9bc8a" stroke-width="2" fill="none" style="animation-duration: 1.5s;"></circle>
+                  <text x="210" y="154" text-anchor="middle" fill="#8a5c16" font-size="11" font-weight="700">Inner · Direct Reuse</text>
+                </g>
+
+                <!-- Core Anchor -->
+                <circle cx="210" cy="210" r="42" fill="#fbfcfa" stroke="#cbd5c8" stroke-width="1.5"></circle>
+                <text x="210" y="206" text-anchor="middle" fill="#14201a" font-size="11" font-weight="700" id="ring-core-title">Inner Loop</text>
+                <text x="210" y="222" text-anchor="middle" fill="#55665b" font-size="10" id="ring-core-sub">Lowest energy</text>
+              </svg>
+            </div>
+
+            <div class="ring-selector-list" role="group" aria-label="Recovery loop tiers">
+              <button class="ring-btn" type="button" data-ring-btn="inner" aria-pressed="true">
+                <span class="ring-btn-index tabular">01</span>
+                <span class="ring-btn-title">Inner Loop — Direct Reuse &amp; Refill</span>
+                <span class="ring-btn-metric">Fastest return</span>
+                <span class="ring-btn-sub">Items stay intact with minimal handling: rental pools, tool libraries, and deposit-backed refill containers.</span>
+              </button>
+              <button class="ring-btn" type="button" data-ring-btn="middle" aria-pressed="false">
+                <span class="ring-btn-index tabular">02</span>
+                <span class="ring-btn-title">Middle Loop — Repair, Refurbish &amp; Resale</span>
+                <span class="ring-btn-metric">Restores function</span>
+                <span class="ring-btn-sub">Worn goods pass through inspection, cleaning, or part replacement before returning with a warranty grade.</span>
+              </button>
+              <button class="ring-btn" type="button" data-ring-btn="outer" aria-pressed="false">
+                <span class="ring-btn-index tabular">03</span>
+                <span class="ring-btn-title">Outer Loop — Material &amp; By-Product Recovery</span>
+                <span class="ring-btn-metric">Closes feedstock</span>
+                <span class="ring-btn-sub">End-of-life offcuts, cullet, timber, and surplus metals match directly with makers and secondary processors.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filterable Models Catalogue -->
+      <section class="section" id="catalogue">
+        <div class="container">
+          <div class="filter-toolbar">
+            <div class="segmented" role="group" aria-label="Filter models by category">
+              <button type="button" data-filter="all" aria-pressed="true" class="is-active">All Models</button>
+              <button type="button" data-filter="rental" aria-pressed="false">Access &amp; Rental</button>
+              <button type="button" data-filter="resale" aria-pressed="false">Resale &amp; Refurb</button>
+              <button type="button" data-filter="refill" aria-pressed="false">Refill &amp; Packaging</button>
+              <button type="button" data-filter="recovery" aria-pressed="false">Material Recovery</button>
+            </div>
+            <div class="catalog-count tabular" id="catalog-count" aria-live="polite">Showing 8 of 8 models</div>
+          </div>
+
+          <div class="models-grid" id="models-grid">
+            <!-- 1. Repair & Refurbish Hub (Photo) -->
+            <article class="model-card" data-category="resale" data-ring="middle">
+              <div class="model-card-visual">
+                <img src="./assets/model-repair.jpg" alt="Artisan repairing a brass desk lamp and ash wood stool joint on a bright workshop bench" loading="lazy" />
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Resale &amp; Refurb</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Middle Loop</span>
+                </div>
+                <h3>Certified Refurbish &amp; Warranty Market</h3>
+                <p>Acquires idle appliances, lamps, or hardware, replaces wear parts, assigns a documented grade, and resells with a fixed service guarantee.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Resale margin + service fee</strong></div>
+                  <div><span>Typical Turn</span><strong>3–14 days intake to list</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for electronics &amp; lighting</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="refurb">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Deposit Refill Network (Photo) -->
+            <article class="model-card" data-category="refill" data-ring="inner">
+              <div class="model-card-visual">
+                <img src="./assets/model-refill.jpg" alt="Rows of apothecary glass refill dispensers and stainless steel scoops on pale oak shelves" loading="lazy" />
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Refill &amp; Packaging</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Inner Loop</span>
+                </div>
+                <h3>Deposit-Backed Refill Pantry</h3>
+                <p>Customers purchase grains, soaps, or pantry oils in standardized glass or steel jars and earn back their deposit at any neighborhood drop counter.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Product margin + bulk savings</strong></div>
+                  <div><span>Typical Turn</span><strong>15–40 jar cycles</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for FMCG &amp; dry goods</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="refill">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Industrial Material Exchange (Photo) -->
+            <article class="model-card" data-category="recovery" data-ring="outer">
+              <div class="model-card-visual">
+                <img src="./assets/model-materials.jpg" alt="Catalog grid of recycled glass cullet, copper wire, cotton offcuts, cork discs, and oak blocks" loading="lazy" />
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Material Recovery</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Outer Loop</span>
+                </div>
+                <h3>B2B Surplus Material Exchange</h3>
+                <p>Connects workshops and factories holding clean offcuts—glass, oak, copper, textiles—with local studios and secondary manufacturers.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Brokerage take-rate (6–12%)</strong></div>
+                  <div><span>Typical Turn</span><strong>Batch pallet matching</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for manufacturing hubs</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="surplus">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Tool & Equipment Library (Custom SVG Glyph) -->
+            <article class="model-card" data-category="rental" data-ring="inner">
+              <div class="model-card-visual model-card-glyph" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none">
+                  <circle cx="72" cy="60" r="34" stroke="#8a5c16" stroke-width="2" stroke-dasharray="5 5"></circle>
+                  <circle cx="168" cy="60" r="34" stroke="#194d3d" stroke-width="2"></circle>
+                  <path d="M98 44 C120 26, 128 26, 142 44" stroke="#194d3d" stroke-width="2.2"></path>
+                  <path d="M142 76 C120 94, 112 94, 98 76" stroke="#8a5c16" stroke-width="2.2"></path>
+                  <text x="72" y="64" text-anchor="middle" fill="#14201a" font-size="11" font-weight="600">Member</text>
+                  <text x="168" y="64" text-anchor="middle" fill="#14201a" font-size="11" font-weight="600">Asset Pool</text>
+                </svg>
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Access &amp; Rental</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Inner Loop</span>
+                </div>
+                <h3>Shared Tool &amp; Gear Library</h3>
+                <p>Replaces occasional private ownership of drills, ladders, projectors, or camp gear with timed neighborhood bookings and shared maintenance.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Annual pass + late fee</strong></div>
+                  <div><span>Typical Turn</span><strong>20+ uses per tool</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for campuses &amp; towns</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="library">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Peer-to-Peer Rental Escrow (Custom SVG Glyph) -->
+            <article class="model-card" data-category="rental" data-ring="inner">
+              <div class="model-card-visual model-card-glyph" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none">
+                  <rect x="28" y="42" width="54" height="36" rx="4" stroke="#194d3d" stroke-width="2" fill="#fbfcfa"></rect>
+                  <rect x="158" y="42" width="54" height="36" rx="4" stroke="#8a5c16" stroke-width="2" fill="#fbfcfa"></rect>
+                  <circle cx="120" cy="60" r="16" stroke="#194d3d" stroke-width="2" fill="#dbe6e0"></circle>
+                  <line x1="82" y1="60" x2="104" y2="60" stroke="#194d3d" stroke-width="2"></line>
+                  <line x1="136" y1="60" x2="158" y2="60" stroke="#8a5c16" stroke-width="2"></line>
+                  <text x="55" y="64" text-anchor="middle" fill="#14201a" font-size="10" font-weight="600">Owner</text>
+                  <text x="120" y="64" text-anchor="middle" fill="#194d3d" font-size="9" font-weight="700">Escrow</text>
+                  <text x="185" y="64" text-anchor="middle" fill="#14201a" font-size="10" font-weight="600">Renter</text>
+                </svg>
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Access &amp; Rental</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Inner Loop</span>
+                </div>
+                <h3>Insured Peer Rental Exchange</h3>
+                <p>Matches idle cameras, event furnishings, or formal attire between verified peers using refundable damage holds and checklist handoffs.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Booking commission + cover</strong></div>
+                  <div><span>Typical Turn</span><strong>Weekend / 3-day slots</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for dense urban zones</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="peer">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Take-Back Trade-In Desk (Custom SVG Glyph) -->
+            <article class="model-card" data-category="resale" data-ring="middle">
+              <div class="model-card-visual model-card-glyph" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none">
+                  <path d="M40 74 L92 32 L148 32 L200 74" stroke="#194d3d" stroke-width="2"></path>
+                  <path d="M200 74 C166 98, 74 98, 40 74" stroke="#8a5c16" stroke-width="2.2" stroke-dasharray="6 5"></path>
+                  <circle cx="40" cy="74" r="6" fill="#194d3d"></circle>
+                  <circle cx="120" cy="32" r="6" fill="#fbfcfa" stroke="#194d3d" stroke-width="2"></circle>
+                  <circle cx="200" cy="74" r="6" fill="#8a5c16"></circle>
+                  <text x="120" y="68" text-anchor="middle" fill="#435449" font-size="11" font-weight="600">Credit → Re-list</text>
+                </svg>
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Resale &amp; Refurb</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Middle Loop</span>
+                </div>
+                <h3>Brand Trade-In &amp; Store Credit</h3>
+                <p>Issues instant store credit when customers mail back past-season apparel, uniforms, or furniture; cleans and sells through an archive tab.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Repeat purchase lift + resale</strong></div>
+                  <div><span>Typical Turn</span><strong>7–21 days restock</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for apparel &amp; furniture</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="tradein">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. Reusable Transit Packaging Pool (Custom SVG Glyph) -->
+            <article class="model-card" data-category="refill" data-ring="inner">
+              <div class="model-card-visual model-card-glyph" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none">
+                  <rect x="44" y="34" width="38" height="30" stroke="#194d3d" stroke-width="2" fill="#fbfcfa"></rect>
+                  <rect x="101" y="34" width="38" height="30" stroke="#194d3d" stroke-width="2" fill="#dbe6e0"></rect>
+                  <rect x="158" y="34" width="38" height="30" stroke="#194d3d" stroke-width="2" fill="#fbfcfa"></rect>
+                  <path d="M177 74 L177 92 L63 92 L63 74" stroke="#8a5c16" stroke-width="2.2"></path>
+                  <text x="120" y="86" text-anchor="middle" fill="#8a5c16" font-size="10" font-weight="600">Folded Flat Return</text>
+                </svg>
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Refill &amp; Packaging</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Inner Loop</span>
+                </div>
+                <h3>Reusable Transit Crate &amp; Mailer Pool</h3>
+                <p>Leases durable foldable crates or padded sleeves across online shops; scans returns via QR code for batch washing and redeployment.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Per-trip fee vs box cost</strong></div>
+                  <div><span>Typical Turn</span><strong>40–100 trips per crate</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for regional fulfillment</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="packaging">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. Deconstruction & Parts Salvage (Custom SVG Glyph) -->
+            <article class="model-card" data-category="recovery" data-ring="outer">
+              <div class="model-card-visual model-card-glyph" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none">
+                  <polygon points="120,20 158,48 144,92 96,92 82,48" stroke="#4f6d61" stroke-width="2" fill="#fbfcfa"></polygon>
+                  <circle cx="62" cy="40" r="8" stroke="#8a5c16" stroke-width="2"></circle>
+                  <rect x="172" y="34" width="16" height="16" stroke="#194d3d" stroke-width="2"></rect>
+                  <circle cx="180" cy="84" r="9" stroke="#194d3d" stroke-width="2"></circle>
+                  <line x1="82" y1="48" x2="70" y2="42" stroke="#8a5c16" stroke-width="1.8" stroke-dasharray="3 3"></line>
+                  <line x1="158" y1="48" x2="172" y2="42" stroke="#194d3d" stroke-width="1.8" stroke-dasharray="3 3"></line>
+                  <line x1="144" y1="86" x2="171" y2="84" stroke="#194d3d" stroke-width="1.8" stroke-dasharray="3 3"></line>
+                </svg>
+              </div>
+              <div class="model-card-body">
+                <div class="meta-line">
+                  <span>Material Recovery</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Outer Loop</span>
+                </div>
+                <h3>Component Harvest &amp; Parts Exchange</h3>
+                <p>Catalogs motors, hinges, timber beams, and display panels extracted from retired stock so repair technicians can source exact spares.</p>
+                <div class="model-card-specs">
+                  <div><span>Primary Revenue</span><strong>Per-component resale</strong></div>
+                  <div><span>Typical Turn</span><strong>Indexed SKU warehouse</strong></div>
+                </div>
+                <div class="model-card-foot">
+                  <span class="meta-line">Good for hardware &amp; interiors</span>
+                  <button class="btn btn-secondary" type="button" data-open-blueprint="parts">Inspect Blueprint</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Accessible Native Dialog for Model Blueprint Details -->
+    <dialog class="blueprint-dialog" id="blueprint-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <div>
+          <p class="meta-line" id="dialog-meta"></p>
+          <h2 id="dialog-title">Model Blueprint</h2>
+        </div>
+        <button class="dialog-close" type="button" id="dialog-close-btn" aria-label="Close blueprint dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+        <p id="dialog-summary"></p>
+        <dl class="dl-grid" id="dialog-specs"></dl>
+        <div style="margin-top: 1.25rem;">
+          <h3>Three-step launch focus</h3>
+          <ol class="dialog-checklist" id="dialog-steps"></ol>
+        </div>
+      </div>
+      <div class="dialog-footer">
+        <a class="btn btn-primary" href="./calculator.html" id="dialog-calc-link">Model This in Calculator</a>
+        <button class="btn btn-secondary" type="button" id="dialog-done-btn">Close</button>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="credit-band">
+        <div class="container">
+          <div class="credit-pair" aria-label="Equal project credits">
+            <div class="credit-slot credit-left">CMR School, Kundapally</div>
+            <div class="credit-divider" aria-hidden="true"></div>
+            <div class="credit-slot credit-right">
+              <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Circular Economy Marketplace Guide · Open static reference</span>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./models.html">Models</a>
+          <a href="./calculator.html">Calculator</a>
+          <a href="./about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Circular Economy Marketplace Guide",
+  "description": "A multi-page static guide to circular economy marketplace models, loop-diagram transitions, unit economics, and readiness checklists. Equally credited to CMR School, Kundapally and Powered by Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

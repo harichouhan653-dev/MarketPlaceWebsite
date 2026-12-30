@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Circular Economy Marketplace Guide</title>
+    <meta name="description" content="A practical multi-page guide to circular economy marketplace models, loop-diagram transitions, and unit economics. Credited equally to CMR School, Kundapally and Powered by Oroindia.com." />
+    <meta property="og:title" content="Circular Economy Marketplace Guide" />
+    <meta property="og:description" content="Explore circular marketplace models, interactive loop transitions, and an economics calculator. CMR School, Kundapally and Powered by Oroindia.com." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="overview">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-wordmark" href="./index.html">Circular Guide</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html" aria-current="page">Overview</a>
+          <a class="nav-link" href="./models.html">Models</a>
+          <a class="nav-link" href="./calculator.html">Calculator</a>
+          <a class="nav-link" href="./about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="./calculator.html">Open Calculator</a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer" data-menu-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+      <a href="./index.html" aria-current="page">Overview</a>
+      <a href="./models.html">Models</a>
+      <a href="./calculator.html">Calculator</a>
+      <a href="./about.html">About</a>
+      <a class="btn btn-primary" href="./calculator.html">Open Calculator</a>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero Split -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="kicker">Circular Economy Marketplace Guide</p>
+              <h1>Keep materials in motion, not in landfill.</h1>
+              <p class="lead">
+                A field-ready reference for designing, pricing, and operating marketplaces built around reuse, repair, refill, and material recovery.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="./models.html">Explore Models</a>
+                <a class="btn btn-quiet" href="./calculator.html">Estimate Loop Economics</a>
+              </div>
+              <div class="hero-co-credit" aria-label="Project attribution">
+                <span>CMR School, Kundapally</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <div class="media-frame">
+                <img
+                  src="./assets/hero-workshop.jpg"
+                  alt="Bright circular economy repair and refill studio with ash wood benches, glass refill vessels, linen textiles, and brass lamp components"
+                  loading="eager"
+                />
+              </div>
+              <p class="figure-caption">Fig. 1 — Combined repair bench, textile return shelf, and dry-goods refill counter in a neighborhood marketplace layout.</p>
+            </div>
+          </div>
+
+          <div class="metrics-strip" aria-label="Guide contents overview">
+            <div class="metric-item">
+              <strong class="tabular">8 Models</strong>
+              <span>Operational blueprints spanning rental, resale, refill, and recovery</span>
+            </div>
+            <div class="metric-item">
+              <strong class="tabular">5 Stages</strong>
+              <span>Interactive flow diagram mapping linear loss versus closed loops</span>
+            </div>
+            <div class="metric-item">
+              <strong class="tabular">3 Loop Tiers</strong>
+              <span>Inner, middle, and outer recovery arcs ranked by retained value</span>
+            </div>
+            <div class="metric-item">
+              <strong class="tabular">Live Calculator</strong>
+              <span>Transparent mass, carbon, and retained-value projections with CSV export</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Loop Diagram Transition Section -->
+      <section class="section section-alt" id="loop-explorer" aria-labelledby="loop-heading">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker">Interactive System Map</p>
+              <h2 id="loop-heading">From linear extraction to a closed marketplace loop</h2>
+              <p>Toggle between the conventional take-make-waste stream and a circular marketplace, then select any node to trace how products and capital return.</p>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Diagram economy mode">
+              <button type="button" data-loop-mode="linear" aria-pressed="false">Linear Stream</button>
+              <button type="button" data-loop-mode="circular" aria-pressed="true" class="is-active">Circular Loop</button>
+            </div>
+          </div>
+
+          <div class="loop-workbench">
+            <div class="loop-stage-frame">
+              <div class="loop-controls-top">
+                <span class="meta-line">
+                  <strong id="loop-mode-caption">Circular Marketplace Mode</strong>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Click any stage node to inspect</span>
+                </span>
+              </div>
+
+              <svg
+                id="main-loop-svg"
+                class="loop-svg loop-mode-circular"
+                viewBox="0 0 640 360"
+                role="img"
+                aria-labelledby="loop-svg-title loop-svg-desc"
+              >
+                <title id="loop-svg-title">Linear versus circular marketplace flow diagram</title>
+                <desc id="loop-svg-desc">Interactive diagram comparing a straight take-make-dispose line to a five-stage closed circular loop linking Source, Design, Exchange, Repair, and Recover.</desc>
+
+                <defs>
+                  <marker id="arrow-pine" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#194d3d"></path>
+                  </marker>
+                  <marker id="arrow-brass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#8a5c16"></path>
+                  </marker>
+                  <marker id="arrow-earth" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#784b40"></path>
+                  </marker>
+                </defs>
+
+                <!-- Linear base line (always visible gently; primary in linear mode) -->
+                <line class="loop-path" x1="88" y1="126" x2="368" y2="126" stroke="#94a690" stroke-width="2.5"></line>
+                <!-- Linear waste discharge arrow -->
+                <g class="linear-waste">
+                  <line x1="392" y1="126" x2="564" y2="126" stroke="#784b40" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrow-earth)"></line>
+                  <text x="488" y="106" text-anchor="middle" fill="#784b40" font-size="12" font-weight="600">Landfill / Downcycle</text>
+                  <text x="488" y="150" text-anchor="middle" fill="#784b40" font-size="11">Value exits after one use</text>
+                </g>
+
+                <!-- Outer Circular Return Arc (Source <- Recover <- Repair <- Exchange) -->
+                <path
+                  class="loop-path circular-only"
+                  d="M 382 126 C 510 126, 518 270, 386 270 L 204 270 C 80 270, 74 148, 86 140"
+                  stroke="#194d3d"
+                  stroke-width="3"
+                  marker-end="url(#arrow-pine)"
+                ></path>
+                <!-- Animated flowing dashes on Circular Outer Arc -->
+                <path
+                  class="loop-flow-stream circular-flow"
+                  d="M 382 126 C 510 126, 518 270, 386 270 L 204 270 C 80 270, 74 148, 86 140"
+                  stroke="#194d3d"
+                  stroke-width="3"
+                ></path>
+
+                <!-- Inner Fast Loop (Exchange <-> Repair shortcut) -->
+                <path
+                  class="loop-path circular-only"
+                  d="M 382 138 C 430 165, 428 214, 380 246"
+                  stroke="#8a5c16"
+                  stroke-width="2.2"
+                  stroke-dasharray="5 5"
+                  marker-end="url(#arrow-brass)"
+                ></path>
+                <text class="circular-only" x="454" y="200" fill="#8a5c16" font-size="11" font-weight="600">Fast inner</text>
+                <text class="circular-only" x="454" y="214" fill="#8a5c16" font-size="11" font-weight="600">reuse arc</text>
+
+                <!-- Forward circulation highlight line -->
+                <path
+                  class="loop-flow-stream circular-flow"
+                  d="M 104 126 L 352 126"
+                  stroke="#194d3d"
+                  stroke-width="3"
+                ></path>
+
+                <!-- Stage Label Banner -->
+                <text x="235" y="42" text-anchor="middle" fill="#435449" font-size="12" font-weight="600">
+                  Primary Product &amp; Service Flow
+                </text>
+
+                <!-- Node 1: Source -->
+                <g class="loop-node is-selected" data-stage-index="0" role="button" tabindex="0" aria-label="Stage 1: Source">
+                  <circle class="node-ring" cx="92" cy="126" r="24"></circle>
+                  <text class="node-num" x="92" y="130" text-anchor="middle">01</text>
+                  <text class="node-label" x="92" y="88" text-anchor="middle">Source</text>
+                </g>
+
+                <!-- Node 2: Design -->
+                <g class="loop-node" data-stage-index="1" role="button" tabindex="0" aria-label="Stage 2: Design">
+                  <circle class="node-ring" cx="236" cy="126" r="24"></circle>
+                  <text class="node-num" x="236" y="130" text-anchor="middle">02</text>
+                  <text class="node-label" x="236" y="88" text-anchor="middle">Design</text>
+                </g>
+
+                <!-- Node 3: Exchange -->
+                <g class="loop-node" data-stage-index="2" role="button" tabindex="0" aria-label="Stage 3: Exchange">
+                  <circle class="node-ring" cx="378" cy="126" r="24"></circle>
+                  <text class="node-num" x="378" y="130" text-anchor="middle">03</text>
+                  <text class="node-label" x="378" y="88" text-anchor="middle">Exchange</text>
+                </g>
+
+                <!-- Node 4: Repair & Refurbish (circular) -->
+                <g class="loop-node circular-only" data-stage-index="3" role="button" tabindex="0" aria-label="Stage 4: Repair">
+                  <circle class="node-ring" cx="378" cy="270" r="24"></circle>
+                  <text class="node-num" x="378" y="274" text-anchor="middle">04</text>
+                  <text class="node-label" x="378" y="314" text-anchor="middle">Repair &amp; Grade</text>
+                </g>
+
+                <!-- Node 5: Recover (circular) -->
+                <g class="loop-node circular-only" data-stage-index="4" role="button" tabindex="0" aria-label="Stage 5: Recover">
+                  <circle class="node-ring" cx="198" cy="270" r="24"></circle>
+                  <text class="node-num" x="198" y="274" text-anchor="middle">05</text>
+                  <text class="node-label" x="198" y="314" text-anchor="middle">Recover Inputs</text>
+                </g>
+              </svg>
+            </div>
+
+            <aside class="loop-detail-panel" id="loop-detail-panel" aria-live="polite">
+              <p class="loop-detail-meta" id="loop-stage-kicker">Stage 01 of 05 · Input Strategy</p>
+              <h3 id="loop-stage-title">Source with second lives in mind</h3>
+              <p id="loop-stage-desc">
+                Circular marketplaces favor durable, mono-material, or modular goods whose components hold resale or refurbishment value long after first deployment.
+              </p>
+              <dl class="loop-detail-metrics">
+                <div>
+                  <dt>Value Lever</dt>
+                  <dd id="loop-stage-lever">Verified origin</dd>
+                </div>
+                <div>
+                  <dt>Typical Retention</dt>
+                  <dd class="tabular" id="loop-stage-retention">80–95% mass</dd>
+                </div>
+              </dl>
+              <div class="loop-stage-nav">
+                <button class="btn btn-secondary" type="button" id="loop-prev-btn">Previous Stage</button>
+                <button class="btn btn-primary" type="button" id="loop-next-btn">Next Stage</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial 3-Tier Salience Section -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <p class="kicker">Core Principles</p>
+              <h2>Why marketplace design determines whether loops close</h2>
+              <p>Materials rarely stay circular through goodwill alone. Pricing, return friction, and grading standards decide whether an item circulates three times or exits once.</p>
+            </div>
+            <a class="btn btn-secondary" href="./about.html">Read Methodology</a>
+          </div>
+
+          <div class="editorial-tiers">
+            <article class="tier-lead">
+              <figure>
+                <div class="media-frame">
+                  <img
+                    src="./assets/model-materials.jpg"
+                    alt="Geometric catalog arrangement of sea-green recycled glass cullet, copper wire, unbleached cotton offcuts, pressed cork discs, and salvaged pale oak blocks"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption class="figure-caption">Fig. 2 — Material library comparing pure reclaimable inputs: cullet, copper, cotton, cork, and solid oak.</figcaption>
+              </figure>
+              <div class="tier-lead-body">
+                <div class="meta-line">
+                  <span>Principle 01</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Embodied Value</span>
+                </div>
+                <h3>Tighter loops preserve more labor and energy than recycling</h3>
+                <p>
+                  Melting a glass jar or shredding cotton back into pulp recaptures only a fraction of its original manufacturing cost. Reusing, refilling, or repairing an intact object keeps its design, machining, and assembly value working across multiple revenue cycles.
+                </p>
+              </div>
+            </article>
+
+            <div class="tier-list">
+              <div class="tier-item">
+                <div class="meta-line">
+                  <span>Principle 02</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Unit Economics</span>
+                </div>
+                <h3>Make return logistics effortless for the buyer</h3>
+                <p>
+                  Refundable deposits, prepaid return sleeves, and neighborhood drop counters raise recovery rates faster than sustainability messaging alone.
+                </p>
+              </div>
+              <div class="tier-item">
+                <div class="meta-line">
+                  <span>Principle 03</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Buyer Trust</span>
+                </div>
+                <h3>Standardize condition grading before scaling listings</h3>
+                <p>
+                  Clear grades (like Mint, Serviced, Field-Worn, or Parts-Only) eliminate hesitation on secondary goods and stabilize marketplace take-rates.
+                </p>
+              </div>
+              <div class="tier-item">
+                <div class="meta-line">
+                  <span>Principle 04</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Supply Reliability</span>
+                </div>
+                <h3>Pair peer supply with commercial take-back anchors</h3>
+                <p>
+                  Relying purely on ad-hoc consumer trade-ins creates uneven inventory. Anchor contracts with schools, offices, or makers smooth seasonal dips.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="guide-index-rows">
+            <a class="index-row" href="./models.html">
+              <span class="meta-line">Chapter 01 · Catalogue</span>
+              <h3>Marketplace Business Models</h3>
+              <p>Compare eight circular operating models across an interactive concentric loop map with revenue blueprints.</p>
+              <span class="index-row-cta">Open Models Catalogue →</span>
+            </a>
+            <a class="index-row" href="./calculator.html">
+              <span class="meta-line">Chapter 02 · Interactive Tool</span>
+              <h3>Loop Economics Calculator</h3>
+              <p>Adjust return rates, cycles per unit, and unit mass to model waste diverted, avoided emissions, and retained value.</p>
+              <span class="index-row-cta">Launch Calculator →</span>
+            </a>
+            <a class="index-row" href="./about.html">
+              <span class="meta-line">Chapter 03 · Field Notes</span>
+              <h3>Methodology &amp; Readiness Checklist</h3>
+              <p>Inspect the conversion factors behind every estimate, review partner credits, and track your launch readiness locally.</p>
+              <span class="index-row-cta">Read About &amp; Credits →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="credit-band">
+        <div class="container">
+          <div class="credit-pair" aria-label="Equal project credits">
+            <div class="credit-slot credit-left">CMR School, Kundapally</div>
+            <div class="credit-divider" aria-hidden="true"></div>
+            <div class="credit-slot credit-right">
+              <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>Circular Economy Marketplace Guide · Open static reference</span>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./models.html">Models</a>
+          <a href="./calculator.html">Calculator</a>
+          <a href="./about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>

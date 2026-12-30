@@ -1,0 +1,12 @@
+{
+  "name": "circular-economy-marketplace-guide",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html models.html calculator.html about.html style.css script.js dist/ && cp -r assets dist/",
+    "preview": "python3 -m http.server 3000 --bind 0.0.0.0 --directory dist",
+    "clean": "rm -rf dist",
+    "lint": "node --check script.js"
+  }
+}
